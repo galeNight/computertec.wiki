@@ -2,3 +2,7 @@ Dokumentere i jeres dagbog/rapport med tekst/screenshots, installation processen
 1. Beskriv med tekst/screenshots hvad i har valgt at sætte af hardware ressourcer (diskplads, hukommelse, processor når i opretter en VM). 
 2. Beskriv ogå med tekst i jeres dagbog/rapport, hvilket type hypervisor i har valgt/brugt (type 1 eller. type 2). 
 3. Beskriv også med tekst i jeres dagbog/rapport, hvilket hypervisor i ville have valgt hvis i havde en Linux maskine og skal teste jeres app i Windows.
+
+
+## nr 1
+dag 1 gik ud på at aktivere hyper-v og installere Ubuntu på en virtuel maskine samt installation af Ubuntu styresystem og dotnet 6 installering imens der blev taget af screenshot til forklaring og derefter validering af kundens problem 
