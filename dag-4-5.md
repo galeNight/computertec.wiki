@@ -1,0 +1,5 @@
+I skal påvise til chefen, at i kan udgive jeres konsol app i en Docker Linux Container fra jeres PC. 
+Dokumentere i jeres dagbog/rapport med tekst/screenshots, installation processen for Docker (I skal installere Docker fra jeres Visual Studio). 
+Efter installation: Vis med screenshots (og lidt beskrivende tekst) at i kan tilgå Docker fra jeres Visual Studio (køre jeres konsol app i container fra Visual Studio). 
+Efter installation: Vis med screenshots (og lidt beskrivende tekst), at i kan deploy konsol app i container uden brug af Visual Studio. (Køre jeres konsol app fra en command prompt (eller andet terminal) med Docker kommandoer). 
+Hvis i er hurtigt færdige, så prøv at opret en konto hos Docker, og udgiv jeres konsol app til Docker repo. Køre herefter jeres konsol app i container på jeres maskine fra Docker repo (brug Docker Desktop app til dette).
