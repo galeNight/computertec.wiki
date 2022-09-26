@@ -24,7 +24,8 @@ tryk på instal ubuntu derefter vælg land og sprog tryk så continue
 Når det er gjort vælgt hvilken slaks instalation og hvor dan det skal gøres derefter tryke på continue
 ![ubunto vm instalation3](https://user-images.githubusercontent.com/97892095/192262006-04a08160-a203-4b3b-9e80-519055639da1.png)
 
+når det er gjort tryk på instal now og der kan komme en warning hvis man vil fortseætte tryk continue
 ![ubunto vm instalation done](https://user-images.githubusercontent.com/97892095/192262068-408e55a5-e7a3-4dbb-90b8-2fc32fde5f28.png)
 
-når det er gjort tryk på instal now og der kan komme en warning hvis man vil fortseætte tryk continue
+når instalationen er færdig kan du tilkomme den virtuele maskine som en grigtig computer bare med ubuntu styresystem
 
