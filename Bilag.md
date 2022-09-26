@@ -4,14 +4,15 @@
 Her har vi installeret hyper-v via cmd man kan også gøre det via PowerShell ved brug af kommandoen Enable-windowsoptionalFeature -online -FeatureName Microsoft-hyper-v -All
 
 # installation af wls via PowerShell
-![installation af wls via powershell](https://user-images.githubusercontent.com/97892095/192259769-dba08be4-67bf-4b25-b0b1-da4dd0243b27.png)
+![instaliton af wls via powershell rettet](https://user-images.githubusercontent.com/97892095/192340520-8ffa8599-8fde-4bb6-bce2-061de9511218.png)
 
 Her blev brugte vi wsl ti installere Ubuntu sub system til Windows via PowerShell ved brug af domsmanden wsl --install -b ubuntu
 
 # oprettelse af virtuel maskine via hyper-v
-![hukommelse på vm](https://user-images.githubusercontent.com/97892095/192260984-b5bd06a9-668e-4ef9-a991-21412413259d.png)
-![vm hardisk](https://user-images.githubusercontent.com/97892095/192261543-f778ec4b-13b3-4983-a817-701daaf5a3b2.png)
-![prosseser](https://user-images.githubusercontent.com/97892095/192261585-5c512617-27d6-42e6-9871-e97fd70cb084.png)
+![hukomelse på vm rettet](https://user-images.githubusercontent.com/97892095/192340848-a976bd19-491e-4684-934b-1c5f82ce3aa8.png)
+![vm hardisk rettet](https://user-images.githubusercontent.com/97892095/192340794-a07ac595-f62b-4337-83ce-4583ae1b91f0.png)
+![processor rettet](https://user-images.githubusercontent.com/97892095/192340765-3e4b409d-f417-4233-a14f-49300ac18148.png)
+
 
 Der blev givet 2048 mb ram til den virtuelle maskine og 20GB hukommelse med 1 processorer
 
@@ -19,13 +20,13 @@ Der blev givet 2048 mb ram til den virtuelle maskine og 20GB hukommelse med 1 pr
 ![ubunto vm instalation rettet](https://user-images.githubusercontent.com/97892095/192281573-1c2770e0-099e-4c62-986a-7ff52260622e.png)
 
 tryk på install Ubuntu derefter vælg land og sprog tryk så continue
-![ubunto vm instalation2](https://user-images.githubusercontent.com/97892095/192261992-3a88500f-a8fb-494d-b6a8-50c5c6445c5d.png)
+![ubunto vm instalation2 rettet](https://user-images.githubusercontent.com/97892095/192341270-0fe15334-5486-4a29-b902-4aed1cc4c2e7.png)
 
 Når det er gjort vælg hvilken slask installation og hvor dan det skal gøres derefter tryk på continue
-![ubunto vm instalation3](https://user-images.githubusercontent.com/97892095/192262006-04a08160-a203-4b3b-9e80-519055639da1.png)
+![ubunto vm instalation3 rettet](https://user-images.githubusercontent.com/97892095/192341320-87c57716-bd94-4f4c-8b11-d380a787cb36.png)
 
 når det er gjort tryk på install now og der kan komme en Warning hvis man vil fortsætte tryk continue
-![Ubuntu vm installation done](https://user-images.githubusercontent.com/97892095/192262068-408e55a5-e7a3-4dbb-90b8-2fc32fde5f28.png)
+![ubunto vm instalation done rettet](https://user-images.githubusercontent.com/97892095/192341383-9032ec24-48df-4b69-8c91-a37ce992e9dd.png)
 
 når installationen er færdig kan du tilkomme den virtuelle maskine som en rigtig computer bare med Ubuntu styresystem
 
