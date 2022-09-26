@@ -11,11 +11,10 @@ Vi har fået en opgave som har et problem fra en kunde, problemet går ud på at
 
 
 ## Link: [Opgavekoden](https://github.com/galeNight/computertec/tree/main/OOPSpotiflixV2-master)
-man kan finde den specifik liner som er fra 46 til 65 og er i Gui.cs filen
 
 
 # Gruppe 4 består af:
-## Alex Angus Ravn
-## Jannick Mørup
-## Johan Gøtzsche Gelting
-## Jonas Barigo Østergaard
+### Alex Angus Ravn
+### Jannick Mørup
+### Johan Gøtzsche Gelting
+### Jonas Barigo Østergaard
