@@ -1,0 +1,4 @@
+• Dokumentere i jeres dagbog/rapport med tekst/screenshots, installation processen af hypervisor, samt oprettelse af en VM med Linux OS.
+ Beskriv med tekst/screenshots hvad i har valgt at sætte af hardware ressourcer (diskplads, hukommelse, processor når i opretter en VM). 
+ Beskriv også med tekst i jeres dagbog/rapport, hvilket type hypervisor i har valgt/brugt (type 1 eller. type 2). 
+ Beskriv også med tekst i jeres dagbog/rapport, hvilket hypervisor i ville have valgt hvis i havde en Linux maskine og skal teste jeres app i Windows.
