@@ -4,13 +4,13 @@ Dokumentere i jeres dagbog/rapport med tekst/screenshots, installation processen
 3. Beskriv også med tekst i jeres dagbog/rapport, hvilket hypervisor i ville have valgt hvis i havde en Linux maskine og skal teste jeres app i Windows.
 
 
-## Nr 1
+## 1.
 Dag 1 gik ud på at aktivere hyper-v og installere Ubuntu på en virtuel maskine samt installation af Ubuntu styresystem og dotnet 6 installering imens der blev taget af screenshot til forklaring og derefter validering af kundens problem
 
-## nr 2
+## 2.
 Vi har valgt at bruge hypervisor type 1 som hedder hyper-v og re indbygget i windows system og skal aktiveres med en command i (cmden) command propen eller powershell
 
-## nr 3
+## 3.
 Vis vi havede et linux styresystem så vil vi bruge hyperviser type 2 fordi det ikke er indbygget in i selve styresystemet og på grund af det bliver man ned til at instalere et program for at bruge det og det er kun windows 10 og op efter at der er inbygget en hypervisor så fra tidliger versioner af window bliver man nød til at bruge type 2
 
 
