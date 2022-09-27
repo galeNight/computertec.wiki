@@ -41,3 +41,8 @@ For at lave en ny virtuel maskine, skal man klikke på knappen "new". Her vil de
 ![](https://github.com/galeNight/computertec/blob/main/billeder/Billeder%20-%20oracle%20install/Oracle%20Ops%C3%A6tning/Expert%20mode.PNG)
 
 ![](https://github.com/galeNight/computertec/blob/main/billeder/Billeder%20-%20oracle%20install/Oracle%20Ops%C3%A6tning/expert%20v2.PNG)
+
+(Færdig installation)
+
+![](https://github.com/galeNight/computertec/blob/main/billeder/Billeder%20-%20oracle%20install/Oracle%20Ops%C3%A6tning/install%20done.PNG)
+
