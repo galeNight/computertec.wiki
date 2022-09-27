@@ -12,3 +12,11 @@ Vi har valgt at bruge hypervisor type 1 som hedder hyper-v og re indbygget i win
 
 ## nr 3
 vis vi havede et linux styresystem så vil vi bruge hyperviser type to fordi det ikke er indbygget in i selve styresystemet og på grund af det bliver man ned til at instalere et program for at bruge det og det er kun windows 10 og op efter at der er inbygget en hypervisor
+
+
+
+
+
+
+## Afprøv om kundens påstand er sand via hypervisor - (Jonas med oracle)
+Vi har også benyttet hypervisor type 2, hvilket er typen der ikke er hardcoded ind i computeren. Dette kan bruges af alle versioner af windows, og vi har valgt at gøre det via VMM'en oracle 
