@@ -10,7 +10,7 @@ Dag 1 blev brugt på at aktivere Hyper-V og på at installere Ubuntu på en virt
 Vi har valgt at bruge Hypervisor type 1, "Hyper-V". Hyper-V er en indbygget virtualiserings funktion i Windows. Hyper-V kan aktiveres i en Command prompt, eller Powershell.
 
 ## 3.
-I modsætning til Windows, så har Linux styresystemer ikke en indygget virtualiserings funktion som Hyper-V. I tilfældet af et Linux styresystem ville man være nød til at downloade ekstern software, den her software ville kvalificere som type 2 Hypervisor
+I modsætning til Windows, så har Linux styresystemer ikke en indbygget virtualiserings funktion som Hyper-V. I tilfældet af et Linux styresystem ville man være nød til at downloade ekstern software, den her software ville kvalificere som type 2 Hypervisor
 
 
 
@@ -18,10 +18,10 @@ I modsætning til Windows, så har Linux styresystemer ikke en indygget virtuali
 
 
 ## Afprøv om kundens påstand er sand via hypervisor - (Oracle)
-Vi har også benyttet hypervisor type 2, hvilket er typen der ikke er hardcoded ind i computeren. Dette kan bruges af alle versioner af windows, og vi har valgt at gøre det via VMM'en oracle da dette kan benyttes af selv windows home edition brugere. Neden under ses en billede gennemgang af installationen:
+Vi har også benyttet os af Hypervisor type 2, som er typen der ikke er indbygget i alle styresystemer. Type 2 Hypervisor kan bruges af alle versioner af Windows siden det er ekstern software. Vi har valgt at gøre det via VMM'en Oracle da dette kan benyttes af selv Windows home edition brugere. Neden under ses en gennemgang af installationen:
 
 ### Installation af oracle
-Først tilgås oracles hjemmeside, hvor der vælges hvilket version der skal downloades.
+Først tilgås Oracles hjemmeside, hvor der vælges hvilken version der skal downloades.
 ![](https://github.com/galeNight/computertec/blob/main/billeder/Billeder%20-%20oracle%20install/Oracle%20Install.PNG)
 
 Efter downloaden er fuldendt, køres wizarden. Wizarden køres med de ønskede indstillinger, vi har valgt at gå med de helt prædefinerede indstillinger til vores install.
@@ -62,7 +62,7 @@ Herefter kunne antallet af processors ændres.
 
 ![](https://github.com/galeNight/computertec/blob/main/billeder/Billeder%20-%20oracle%20install/vtx%20not%20enabled.PNG)
 
-Denne fejkode opstod desuden før jeg havde slået virtualization til, hvilket betyder at virtualization skal være slået til før man kan benytte sig af vm'en. Desuden er diverse windows features også slået til hvilket ses her:
+Denne fejlkode opstod desuden før jeg havde slået virtualization til, hvilket betyder at virtualization skal være slået til før man kan benytte sig af vm'en. Desuden er diverse windows features også slået til hvilket ses her:
 
 ![](https://github.com/galeNight/computertec/blob/main/billeder/Billeder%20-%20oracle%20install/Windows%20Features.PNG)
 
