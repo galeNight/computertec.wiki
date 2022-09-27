@@ -6,5 +6,5 @@ I skal påvise til chefen, at i kan udvikle i både Linux og Windows OS fra jere
 4. Vis med screenshot hvordan i kan starte/køre en Linux kompatibel software i Linux miljøet på jeres Windows PC.
 > * Visual Studio Code er et godt eksempel på en Linux kompatibel software. Installer, starte og køre VS Code i Linux miljøet. (I kan se at den køre i Linux miljøet når i vælger ”Open folder” og den så viser folderne fra Linux filsystemet og ikke fra Windows filsystem)..
 
-# Nr 1
+# 1.
 I løbet af dag 2 har vi downloadet og configuret WLS i tandem med Visual studio code. Vi har også gjort vores kode kompatibel med linux miljøer og systemer. Hele proccesen er dokumenteret.
