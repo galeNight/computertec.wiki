@@ -150,10 +150,24 @@ Endelig vil en download starte. Når den er færdig åbner man den og vælger at
 
 Nu skal man installere den ligesom man installerede VS Code.
 
-Efter dette kan man gå tilbage til sin kode, åbne en terminal i vs code, skrive dotenet build, vente på at den bygget koden, og til sidst skrive dotnet run hvorefter koden vil køres i terminalen.
+### Testning af Spotiflix Program
+
+Når man er tilbage i sin kode, skal man åbne en terminal i vs code, skrive dotenet build, vente på at den bygget koden, og til sidst skrive dotnet run hvorefter koden vil køres i terminalen.
 
 Her skal man være opmærksom på at man er i den rigtige mappe når man skrive dotnet build og dotnet run. Man kan skifte mappe med "cd" kommandoen og få en liste over de elementer der er i den mappe man er i med kommandoen "ls".
 
 ![](https://github.com/galeNight/computertec/blob/main/billeder/Billeder%20-%20oracle%20install/dotnet%20build.PNG)
 ![](https://github.com/galeNight/computertec/blob/main/billeder/Billeder%20-%20oracle%20install/dotnet%20run.PNG)
+
+Nu kan man teste programmet. hvilket vi har gjort her:
+
+![](https://github.com/galeNight/computertec/blob/main/billeder/Billeder%20-%20oracle%20install/1%20loop.PNG)
+
+![](https://github.com/galeNight/computertec/blob/main/billeder/Billeder%20-%20oracle%20install/file%20saved.PNG)
+
+Her ses det at min jason fil er blevet gemt i c drevet. Men når man kigger i drevet findes den ikke.
+
+![](https://github.com/galeNight/computertec/blob/main/billeder/Billeder%20-%20oracle%20install/no%20c%201.PNG)
+![](https://github.com/galeNight/computertec/blob/main/billeder/Billeder%20-%20oracle%20install/no%20c%202.PNG)
+![](https://github.com/galeNight/computertec/blob/main/billeder/Billeder%20-%20oracle%20install/no%20c%203.PNG)
 
