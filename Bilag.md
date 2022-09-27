@@ -40,7 +40,7 @@ her visse hvordan vi installeret detnet6
 
 På dette billede visses at koden der laver json filen ikke bliver lavet som kunden påstod
 
-#Linux error message
+# Linux error message
 ![linuxErrorMessage1](https://user-images.githubusercontent.com/97892095/192432229-e1135f33-0cb2-4f1b-b1b3-0488e4bb6b2c.png)
 
 på dette billede visse at koden ikke virker på grund af koden ikke er lavet til cross platform og at på et Linux system der ikke kan ragere på input der bliver givet
