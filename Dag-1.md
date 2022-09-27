@@ -104,3 +104,9 @@ Nu går installationen rigtigt i gang, dette kan tage lidt tid. Når installatio
 
 ![](https://github.com/galeNight/computertec/blob/main/billeder/Billeder%20-%20oracle%20install/install%20started.PNG)
 ![](https://github.com/galeNight/computertec/blob/main/billeder/Billeder%20-%20oracle%20install/install%20complete.PNG)
+
+Når man har genstartet vm'en vil man blive bedt om, at connecte sine online accounts, installere og sætte op livePatch, om man vil sende system info(diagnostics) og om man vil slå location services til. Dette kan alt skippes og man kan selv bestemme om det er noget man vil.
+
+Nu vil man komme til et vindue hvor ubuntu har nogle forskellige softwares den anbefaler. Her er vs code i blandt, så det kan man trykke på og derefter trykke done oppe i højre hjørne.
+
+![](https://github.com/galeNight/computertec/blob/main/billeder/Billeder%20-%20oracle%20install/ready%20to%20go!.PNG)
