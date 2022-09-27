@@ -24,3 +24,29 @@ her bruger vi commandet dotnet build og dotnet run for at køre det i virsual co
 ![lunux i windowspng](https://user-images.githubusercontent.com/97892095/192519791-f4129e84-793f-4b4e-9305-aaf6f09fd2c6.png)
 
 det er mulig at køre linux progammer på windows da det er cross platform men kun fra window 10 op op efter
+
+
+
+
+## Installation af WSL på Windows 10 Home edition
+### Installation af ubuntu terminal til windows
+
+For at installere WSL på windows 10 home edition, skal man først ind og slå windows subsystem for linux til. Dette gøres i "Turn windows features on or off". Her finder man "windows subsystem for linux" og slår den til i en checkbox. Når man har gjort dette skal ens pc genstarte.
+
+Når computeren er genstartet skal man instalelre det linux subsystem man gerne vil køre, vi har valgt at installere ubuntu. En nem måde at gøre dette på, er at åbne microsoft store og søge på ubuntu, her kan man vælge en specifik version hvis det ønskes, og installere den.
+
+Nu kan man åbne en ubuntu terminal ved at åbne ubuntu appen man har installeret.
+
+Man kan desuden installere WSL på en nem måde i command prompt eller bash. Her skal man blot indtaste kommandoen "wsl --install".
+
+### WSL på VS Code
+
+Hvis man har installeret wsl og vs code, skal man installere en extension som findes [her](https://aka.ms/vscode-remote/download/extension)
+
+Nu kan man åbne wsl på 2 forskellige måder:
+
+I cmd/bash kan man skrive kommandoen "wsl" for at åbne wsl, nu kan man navigere til det repo man gerne vil åbne med vs code. Når man har fundet sit repo, skal man skrive "code ." hvorefter vs code vil åbne. VS CODE vil installere nogle forskellige ting for at kunne virke. For opsætning af vs code i linux se dag 1.
+
+når man vil benytte sig af wsl kan man enten bruge ovenstående metode, men der burde meget gerne være dukket et grønt symbol op på windows VS code hvor der står wsl. Dette kan man klikke på og vælge new window for at åbne wsl med et standard distro(ubuntu i vores tilfælde).
+
+Hvis man støder på problemer under installationen
