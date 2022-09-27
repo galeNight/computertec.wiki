@@ -45,6 +45,16 @@ På dette billede visses at koden der laver json filen ikke bliver lavet som kun
 
 på dette billede visse at koden ikke virker på grund af koden ikke er lavet til cross platform og at på et Linux system der ikke kan ragere på input der bliver givet
 
+# Filepath
+![edited path](https://user-images.githubusercontent.com/97892095/192459499-7e47f25d-f3b9-41ea-a971-3dd53fa404fa.png)
+
+for at få coden til at lave filen spotiflixData.json bliver man ned til at om kode path koden så den ikke gemmer i c drev som linux ikke har
+
+# save file
+![save success](https://user-images.githubusercontent.com/97892095/192460123-c9ccfa1b-a462-4d8c-9b21-d1e8da4c5401.png)
+
+når man har ændret path wayen så kan den genarare en file og gemme den i det valgte sted
+
 # SDK dotnet install 
 ![sdk install start](https://user-images.githubusercontent.com/97892095/192457599-df447595-a09b-4927-b0b5-7e749dc8b07f.png)
 
