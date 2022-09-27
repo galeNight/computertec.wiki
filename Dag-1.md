@@ -114,3 +114,14 @@ Nu vil man komme til et vindue hvor ubuntu har nogle forskellige softwares den a
 Derefter vil ubuntus "software" app åbnes med vs code klar til at blive installeret. Her trykke man blot install og så går installationen i gang.
 
 ![](https://github.com/galeNight/computertec/blob/main/billeder/Billeder%20-%20oracle%20install/install%20vs%20code.PNG)
+
+### VS Code Opsætning
+Når man åbner VS Code, er der en guidet opsætning der er god at følge, her kan man teste nogle af de forskellige funktioner og installere de vigtigste hjælpe software bla. git. For at installere git skrives kommandoen "sudo apt install git-all" i linux terminalen. Dette er ikke et krav, men man gør det nemmere for en selv at hente kode ned, ved at installere git.
+
+![](https://github.com/galeNight/computertec/blob/main/billeder/Billeder%20-%20oracle%20install/git%20installing.PNG)
+
+Derudover skal man bruge en C# extensions i VS Code for at kunne køre C# programmer. Her går man blot til extension tabben og søger på C# og installere den her.
+
+![](https://github.com/galeNight/computertec/blob/main/billeder/Billeder%20-%20oracle%20install/c%23%20extension%20install.PNG)
+
+Når det er installeret
