@@ -13,7 +13,6 @@ I løbet af dag 2 har vi downloadet og configuret WLS i tandem med Visual studio
 ![ubuntu file way](https://user-images.githubusercontent.com/97892095/192517768-a34581a0-7351-48de-8ef4-c7b37a027496.png)
 
 for at finde linux filerne skal man bruge explorer.exe . fra en linux terminal(wls)eller ubuntu on winwows
-
 # 3.
 ![dotnet build](https://user-images.githubusercontent.com/97892095/192518807-357e4b22-fcb9-483c-b885-7c1823405401.png)
 ![dotnet run](https://user-images.githubusercontent.com/97892095/192518818-dc080858-f47a-49e1-8c2d-c5aee2f2cc0a.png)
