@@ -28,4 +28,4 @@ Efter downloaden er fuldendt, køres wizarden. Wizarden køres med de ønskede i
 ![](https://github.com/galeNight/computertec/blob/main/billeder/Billeder%20-%20oracle%20install/Oracle%20Wiz.PNG)
 
 Når installationen er færdig og programmet åbnes, vil det ligne dette billede:
-![](https://github.com/galeNight/computertec/blob/main/billeder/Billeder%20-%20oracle%20install/Oracle%20Manager.PNG)
+![](https://github.com/galeNight/computertec/blob/main/billeder/Billeder%20-%20oracle%20install/Oracle%20manager.PNG)
