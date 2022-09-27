@@ -110,3 +110,7 @@ Når man har genstartet vm'en vil man blive bedt om, at connecte sine online acc
 Nu vil man komme til et vindue hvor ubuntu har nogle forskellige softwares den anbefaler. Her er vs code i blandt, så det kan man trykke på og derefter trykke done oppe i højre hjørne.
 
 ![](https://github.com/galeNight/computertec/blob/main/billeder/Billeder%20-%20oracle%20install/ready%20to%20go!.PNG)
+
+Derefter vil ubuntus "software" app åbnes med vs code klar til at blive installeret. Her trykke man blot install og så går installationen i gang.
+
+![](https://github.com/galeNight/computertec/blob/main/billeder/Billeder%20-%20oracle%20install/install%20vs%20code.PNG)
