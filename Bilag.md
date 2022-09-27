@@ -45,4 +45,9 @@ På dette billede visses at koden der laver json filen ikke bliver lavet som kun
 
 på dette billede visse at koden ikke virker på grund af koden ikke er lavet til cross platform og at på et Linux system der ikke kan ragere på input der bliver givet
 
-#
+# Dotnet build og run
+![dotnet build](https://user-images.githubusercontent.com/97892095/192452113-6ede9b7f-2ed2-463d-8f34-0e05d24f2e6e.png)
+![dotnet run](https://user-images.githubusercontent.com/97892095/192452120-646bf195-2b21-4e45-9870-4d7e56ce35b2.png)
+
+Her har vi commanden på hvordan man builder og køre programmet i llinux
+
