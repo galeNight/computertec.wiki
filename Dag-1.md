@@ -19,6 +19,13 @@ Vis vi havede et linux styresystem så vil vi bruge hyperviser type 2 fordi det 
 
 
 ## Afprøv om kundens påstand er sand via hypervisor - (Jonas med oracle)
-Vi har også benyttet hypervisor type 2, hvilket er typen der ikke er hardcoded ind i computeren. Dette kan bruges af alle versioner af windows, og vi har valgt at gøre det via VMM'en oracle da dette kan benyttes af selv windows home edition brugere.
+Vi har også benyttet hypervisor type 2, hvilket er typen der ikke er hardcoded ind i computeren. Dette kan bruges af alle versioner af windows, og vi har valgt at gøre det via VMM'en oracle da dette kan benyttes af selv windows home edition brugere. Neden under ses en billed gennemgang af installationen:
 
+Først tilgås oracles hjemmeside, hvor der vælges hvilket version der skal downloades.
 ![](https://github.com/galeNight/computertec/blob/main/billeder/Billeder%20-%20oracle%20install/Oracle%20Install.PNG)
+
+Efter downloaden er fuldendt, køres wizarden. Wizarden køres med de ønskede indstillinger, vi har valgt at gå med de helt prædefinerede indstillinger til vores install.
+![](https://github.com/galeNight/computertec/blob/main/billeder/Billeder%20-%20oracle%20install/Oracle%20Wiz.PNG)
+
+Når installationen er færdig og programmet åbnes, vil det ligne dette billede:
+![](https://github.com/galeNight/computertec/blob/main/billeder/Billeder%20-%20oracle%20install/Oracle%20Manager.PNG)
