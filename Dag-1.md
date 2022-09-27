@@ -124,4 +124,10 @@ Derudover skal man bruge en C# extensions i VS Code for at kunne køre C# progra
 
 ![](https://github.com/galeNight/computertec/blob/main/billeder/Billeder%20-%20oracle%20install/c%23%20extension%20install.PNG)
 
-Når det er installeret og man har hentet sin C# kode, vil man opdage at VS Code prompter en til at installere dotnet SDK. Dette skal bruges for at kunne køre koden i debug. ![](https://github.com/galeNight/computertec/blob/main/billeder/Billeder%20-%20oracle%20install/get%20sdk.PNG)
+Når det er installeret og man har hentet sin C# kode, vil man opdage at VS Code prompter en til at installere dotnet SDK. Dette skal bruges for at kunne køre koden i debug. 
+
+![](https://github.com/galeNight/computertec/blob/main/billeder/Billeder%20-%20oracle%20install/get%20sdk.PNG)
+
+her vil man komme ind på microsofts hjemmeside hvor man kan downloade .net sdk, her skal man vælge install for linux.
+
+![](https://github.com/galeNight/computertec/blob/main/billeder/Billeder%20-%20oracle%20install/sdk%20install.PNG)
