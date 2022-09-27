@@ -49,4 +49,17 @@ I cmd/bash kan man skrive kommandoen "wsl" for at åbne wsl, nu kan man navigere
 
 når man vil benytte sig af wsl kan man enten bruge ovenstående metode, men der burde meget gerne være dukket et grønt symbol op på windows VS code hvor der står wsl. Dette kan man klikke på og vælge new window for at åbne wsl med et standard distro(ubuntu i vores tilfælde).
 
-Hvis man støder på problemer under installationen
+Hvis man støder på dette problem under installationen:
+
+[2019-11-09 01:04:18.721] Starting server: /home/mellowd/.vscode-server/bin/86405ea23e3937316009fc27c9361deee66ffbf5/server.sh --port=0 --fileWatcherPolling=0
+[2019-11-09 01:04:18.721] /bin/gzip: 10: Syntax error: "(" unexpected
+[2019-11-09 01:04:18.721] tar: Child returned status 2
+[2019-11-09 01:04:18.721] tar: Error is not recoverable: exiting now
+[2019-11-09 01:04:18.721] /bin/gzip: 10: Syntax error: "(" unexpected
+[2019-11-09 01:04:18.721] tar: Child returned status 2
+[2019-11-09 01:04:18.721] tar: Error is not recoverable: exiting now
+[2019-11-09 01:04:18.721] ERROR: Unpacking failed: Files expected: 0, is 1
+[2019-11-09 01:04:18.721] /mnt/c/Users/mellowd/.vscode/extensions/ms-vscode-remote.remote-wsl-0.40.2/scripts/wslServer.sh: 60: /home/mellowd/.vscode-server/bin/86405ea23e3937316009fc27c9361deee66ffbf5/server.sh: not found
+[2019-11-09 01:04:18.721] VS Code Server for WSL closed unexpectedly.
+
+kan man køre denne kommando "echo -en '\x10' | sudo dd of=/usr/bin/gzip count=1 bs=1 conv=notrunc seek=$((0x189))" for at få det til at virke.
