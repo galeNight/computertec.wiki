@@ -72,7 +72,16 @@ Den sidste vigtige ting at gøre, inden man starter sin vm, er at koble sin iso 
 ![](https://github.com/galeNight/computertec/blob/main/billeder/Billeder%20-%20oracle%20install/Valgt%20Iso.PNG)
 
 ### Installation af Linux / Ubuntu
-Når man åbner sin nye VM med ubuntu på, vil den først gå i gang med at installere OS'et til vm'en. Her får man nogle forskellige muligheder for hvordan det skal installeres.
+Når man åbner sin nye VM med ubuntu på, vil den først gå i gang med at installere OS'et til vm'en. Her får man nogle forskellige muligheder for hvordan det skal installeres. Her har vi valgt Try Install Ubuntu.
 
 ![](https://github.com/galeNight/computertec/blob/main/billeder/Billeder%20-%20oracle%20install/Ubuntu%20Install.PNG)
+
+efter installationen er startet, vil det næste skridt være enten kun at prøve ubuntu, eller helt at installere ubuntu. Her vil vi genre lave en clean install af ubuntu og derfor vælger vi at installere det. Her kan man desuden også vælge hvilket sprog man vil have sit OS til at være I. Vi foretrækker engelsk, fordi det er lettere at troubleshoote I.
+
+![](https://github.com/galeNight/computertec/blob/main/billeder/Billeder%20-%20oracle%20install/Type%20of%20install%20-%20ubuntu.PNG)
+
+Derefter skal man vælge tastatur layout, her vælger vi dansk tastatur med et windows layout.
+
+![](https://github.com/galeNight/computertec/blob/main/billeder/Billeder%20-%20oracle%20install/keyboard%20install.PNG)
+
 
