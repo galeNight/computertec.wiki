@@ -63,3 +63,15 @@ Hvis man støder på dette problem under installationen:
 [2019-11-09 01:04:18.721] VS Code Server for WSL closed unexpectedly.
 
 kan man køre denne kommando "echo -en '\x10' | sudo dd of=/usr/bin/gzip count=1 bs=1 conv=notrunc seek=$((0x189))" for at få det til at virke.
+
+Derefter kan man køre kommandoerne 
+
+"sudo apt-get update && \ sudo apt-get install -y dotnet-sdk-6.0"
+
+og
+
+"wget https://packages.microsoft.com/config/ubuntu/22.04/packages-microsoft-prod.deb -O packages-microsoft-prod.deb
+sudo dpkg -i packages-microsoft-prod.deb
+rm packages-microsoft-prod.deb"
+
+I vs code terminalen for at installere sdk og åbne de nødvendige porte.
