@@ -67,8 +67,12 @@ Denne fejkode opstod desuden før jeg havde slået virtualization til, hvilket b
 
 ![](https://github.com/galeNight/computertec/blob/main/billeder/Billeder%20-%20oracle%20install/Windows%20Features.PNG)
 
-Den sidste vigtige ting at gøre, inden man starter sin vm, er at koble sin iso fil til ens vm. dette gøres i settings --> Storage
+Den sidste vigtige ting at gøre, inden man starter sin vm, er at koble sin iso fil til ens vm. Dette gøres i settings --> Storage
 
 ![](https://github.com/galeNight/computertec/blob/main/billeder/Billeder%20-%20oracle%20install/Valgt%20Iso.PNG)
 
+### Installation af Linux / Ubuntu
+Når man åbner sin nye VM med ubuntu på, vil den først gå i gang med at installere OS'et til vm'en. Her får man nogle forskellige muligheder for hvordan det skal installeres.
+
+![](https://github.com/galeNight/computertec/blob/main/billeder/Billeder%20-%20oracle%20install/Ubuntu%20Install.PNG)
 
