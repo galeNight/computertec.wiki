@@ -7,7 +7,7 @@ Vi har fået en opgave som har et problem fra en kunde, problemet går ud på at
 
 ## Link: [Dag 4/5](https://github.com/galeNight/computertec/wiki/Dag-4-til--5)
 
-## Link: [Dilag](https://github.com/galeNight/computertec/wiki/Bilag)
+## Link: [Bilag](https://github.com/galeNight/computertec/wiki/Bilag)
 
 
 ## Link: [Opgavekoden](https://github.com/galeNight/computertec/tree/main/OOPSpotiflixV2-master)
