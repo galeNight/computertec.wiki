@@ -19,7 +19,7 @@ Vis vi havede et linux styresystem så vil vi bruge hyperviser type 2 fordi det 
 
 
 ## Afprøv om kundens påstand er sand via hypervisor - (Oracle)
-Vi har også benyttet hypervisor type 2, hvilket er typen der ikke er hardcoded ind i computeren. Dette kan bruges af alle versioner af windows, og vi har valgt at gøre det via VMM'en oracle da dette kan benyttes af selv windows home edition brugere. Neden under ses en billed gennemgang af installationen:
+Vi har også benyttet hypervisor type 2, hvilket er typen der ikke er hardcoded ind i computeren. Dette kan bruges af alle versioner af windows, og vi har valgt at gøre det via VMM'en oracle da dette kan benyttes af selv windows home edition brugere. Neden under ses en billede gennemgang af installationen:
 
 ### Installation af oracle
 Først tilgås oracles hjemmeside, hvor der vælges hvilket version der skal downloades.
