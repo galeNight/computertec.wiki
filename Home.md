@@ -14,7 +14,7 @@ Vi har fået en opgave som har et problem fra en kunde, problemet går ud på at
 
 
 # Gruppe 4 består af:
-### Alex Angus Ravn
-### Jannick Mørup
-### Johan Gøtzsche Gelting
-### Jonas Barigo Østergaard
+*  Alex Angus Ravn
+*  Jannick Mørup
+*  Johan Gøtzsche Gelting
+*  Jonas Barigo Østergaard
