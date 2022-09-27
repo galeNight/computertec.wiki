@@ -5,10 +5,10 @@ Dokumentere i jeres dagbog/rapport med tekst/screenshots, installation processen
 
 
 ## nr 1
-Dag 1 gik ud på at aktivere Hyper-v og installere Ubuntu på en virtuel maskine, samt installation af Ubuntu styresystem og dotnet 6. I processen har vi valideret kundens problem, og dokumenteret efter behov.
+Dag 1 gik ud på at aktivere hyper-v og installere Ubuntu på en virtuel maskine samt installation af Ubuntu styresystem og dotnet 6 installering imens der blev taget af screenshot til forklaring og derefter validering af kundens problem
 
 ## nr 2
-Vi har valgt at bruge Hypervisor type 1, "Hyper-V" og re indbygget i windows system og skal aktiveres med en command i (cmden) command propen eller powershell
+Vi har valgt at bruge hypervisor type 1 som hedder hyper-v og re indbygget i windows system og skal aktiveres med en command i (cmden) command propen eller powershell
 
 ## nr 3
 Vis vi havede et linux styresystem så vil vi bruge hyperviser type 2 fordi det ikke er indbygget in i selve styresystemet og på grund af det bliver man ned til at instalere et program for at bruge det og det er kun windows 10 og op efter at der er inbygget en hypervisor så fra tidliger versioner af window bliver man nød til at bruge type 2
@@ -171,3 +171,12 @@ Her ses det at min jason fil er blevet gemt i c drevet. Men når man kigger i dr
 ![](https://github.com/galeNight/computertec/blob/main/billeder/Billeder%20-%20oracle%20install/no%20c%202.PNG)
 ![](https://github.com/galeNight/computertec/blob/main/billeder/Billeder%20-%20oracle%20install/no%20c%203.PNG)
 
+Istedet for at hardcode fil pathen til c drevet kan man lave path'en relativ. Dette kan gøres på forskellige måder og her er et eksempel på hvordan det kunne gøres:
+
+![](https://github.com/galeNight/computertec/blob/main/billeder/Billeder%20-%20oracle%20install/edited%20path.PNG)
+
+Her findes application data folderen. på linux hedder den .config og på windows hedder den appdata. I begge tilfælde er de normalt gemt for brugeren, man kan dog slå en funktion til, så man kan se gemte filer.
+
+hvis man køre programmet igen og gemmer, vil filen oprettes:
+
+![](https://github.com/galeNight/computertec/blob/main/billeder/Billeder%20-%20oracle%20install/save%20success.PNG)
