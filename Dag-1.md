@@ -21,6 +21,7 @@ Vis vi havede et linux styresystem så vil vi bruge hyperviser type 2 fordi det 
 ## Afprøv om kundens påstand er sand via hypervisor - (Jonas med oracle)
 Vi har også benyttet hypervisor type 2, hvilket er typen der ikke er hardcoded ind i computeren. Dette kan bruges af alle versioner af windows, og vi har valgt at gøre det via VMM'en oracle da dette kan benyttes af selv windows home edition brugere. Neden under ses en billed gennemgang af installationen:
 
+### Installation af oracle
 Først tilgås oracles hjemmeside, hvor der vælges hvilket version der skal downloades.
 ![](https://github.com/galeNight/computertec/blob/main/billeder/Billeder%20-%20oracle%20install/Oracle%20Install.PNG)
 
@@ -29,6 +30,8 @@ Efter downloaden er fuldendt, køres wizarden. Wizarden køres med de ønskede i
 
 Når installationen er færdig og programmet åbnes, vil det ligne dette billede:
 ![](https://github.com/galeNight/computertec/blob/main/billeder/Billeder%20-%20oracle%20install/Oracle%20manager.PNG)
+
+### Opsætning af virtuelle maskiner
 
 For at lave en ny virtuel maskine, skal man klikke på knappen "new". Her vil der være en guidet opsætning som man kan følge, man kan evt. vælge at bruge expert mode, hvor man får alle de forskellige indstillinger med det samme.
 
@@ -47,3 +50,5 @@ For at lave en ny virtuel maskine, skal man klikke på knappen "new". Her vil de
 ![](https://github.com/galeNight/computertec/blob/main/billeder/Billeder%20-%20oracle%20install/Oracle%20Ops%C3%A6tning/install%20done.PNG)
 
 Her kan man desuden se, at der er oprettet 2 virtuelle maskiner. Det er vigtigt at vælge den rigtige når man enten vil starte den virtuelle maskine, eller ændre indstillinger på den virtuelle maskine.
+
+
