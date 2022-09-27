@@ -61,5 +61,14 @@ På billedet her kan jeg ikke ændre på slideren, men det er ikke fordi min vm 
 
 Herefter kunne antallet af processors ændres.
 
+![](https://github.com/galeNight/computertec/blob/main/billeder/Billeder%20-%20oracle%20install/vtx%20not%20enabled.PNG)
 
-![]()
+Denne fejkode opstod desuden før jeg havde slået virtualization til, hvilket betyder at virtualization skal være slået til før man kan benytte sig af vm'en. Desuden er diverse windows features også slået til hvilket ses her:
+
+![](https://github.com/galeNight/computertec/blob/main/billeder/Billeder%20-%20oracle%20install/Windows%20Features.PNG)
+
+Den sidste vigtige ting at gøre, inden man starter sin vm, er at koble sin iso fil til ens vm. dette gøres i settings --> Storage
+
+![](https://github.com/galeNight/computertec/blob/main/billeder/Billeder%20-%20oracle%20install/Valgt%20Iso.PNG)
+
+
