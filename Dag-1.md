@@ -180,3 +180,5 @@ Her findes application data folderen. på linux hedder den .config og på window
 hvis man køre programmet igen og gemmer, vil filen oprettes:
 
 ![](https://github.com/galeNight/computertec/blob/main/billeder/Billeder%20-%20oracle%20install/save%20success.PNG)
+
+man burde dog her oprette en mappe så man ved hvilket program filen tilhøre.
