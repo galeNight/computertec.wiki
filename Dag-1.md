@@ -5,4 +5,7 @@ Dokumentere i jeres dagbog/rapport med tekst/screenshots, installation processen
 
 
 ## nr 1
-dag 1 gik ud på at aktivere hyper-v og installere Ubuntu på en virtuel maskine samt installation af Ubuntu styresystem og dotnet 6 installering imens der blev taget af screenshot til forklaring og derefter validering af kundens problem 
+dag 1 gik ud på at aktivere hyper-v og installere Ubuntu på en virtuel maskine samt installation af Ubuntu styresystem og dotnet 6 installering imens der blev taget af screenshot til forklaring og derefter validering af kundens problem
+
+## nr 2
+Vi har valgt at bruge hypervisor type 1 som hedder hyper-v og re indbygget i windows system og skal aktiveres med en command i (cmden) command propen
