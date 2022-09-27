@@ -140,9 +140,20 @@ Så kommer man videre til endnu en ny side, her skal man vælge jammy 22.04LTS, 
 
 ![](https://github.com/galeNight/computertec/blob/main/billeder/Billeder%20-%20oracle%20install/chose%20amd64.PNG)
 
-Her skal man vælge amd64, nu vil en download begynde. Derefter åbnes endu en ny side.
+Her skal man vælge amd64. Derefter åbnes endu en ny side.
 
 ![](https://github.com/galeNight/computertec/blob/main/billeder/Billeder%20-%20oracle%20install/click%20link.PNG)
 
+Endelig vil en download starte. Når den er færdig åbner man den og vælger at køre den i "software".
 
-Når den er færdig åbner man den og vælger at køre den i "software"
+![](https://github.com/galeNight/computertec/blob/main/billeder/Billeder%20-%20oracle%20install/software%20installer.PNG)
+
+Nu skal man installere den ligesom man installerede VS Code.
+
+Efter dette kan man gå tilbage til sin kode, åbne en terminal i vs code, skrive dotenet build, vente på at den bygget koden, og til sidst skrive dotnet run hvorefter koden vil køres i terminalen.
+
+Her skal man være opmærksom på at man er i den rigtige mappe når man skrive dotnet build og dotnet run. Man kan skifte mappe med "cd" kommandoen og få en liste over de elementer der er i den mappe man er i med kommandoen "ls".
+
+![](https://github.com/galeNight/computertec/blob/main/billeder/Billeder%20-%20oracle%20install/dotnet%20build.PNG)
+![](https://github.com/galeNight/computertec/blob/main/billeder/Billeder%20-%20oracle%20install/dotnet%20run.PNG)
+
