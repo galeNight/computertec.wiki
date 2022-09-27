@@ -4,7 +4,7 @@ Dokumentere i jeres dagbog/rapport med tekst/screenshots, installation processen
 3. Beskriv også med tekst i jeres dagbog/rapport, hvilket hypervisor i ville have valgt hvis i havde en Linux maskine og skal teste jeres app i Windows.
 
 
-## nr 1
+## Nr 1
 Dag 1 gik ud på at aktivere hyper-v og installere Ubuntu på en virtuel maskine samt installation af Ubuntu styresystem og dotnet 6 installering imens der blev taget af screenshot til forklaring og derefter validering af kundens problem
 
 ## nr 2
