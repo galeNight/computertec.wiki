@@ -130,4 +130,19 @@ Når det er installeret og man har hentet sin C# kode, vil man opdage at VS Code
 
 her vil man komme ind på microsofts hjemmeside hvor man kan downloade .net sdk, her skal man vælge install for linux.
 
-![](https://github.com/galeNight/computertec/blob/main/billeder/Billeder%20-%20oracle%20install/sdk%20install.PNG)
+![](https://github.com/galeNight/computertec/blob/main/billeder/Billeder%20-%20oracle%20install/sdk%20install%20start.PNG)
+
+Derefter bliver en ny side åbnet, her skal man trykke på linket hvor der står ubuntu
+
+![](https://github.com/galeNight/computertec/blob/main/billeder/Billeder%20-%20oracle%20install/Install%20ubuntu%20package.PNG)
+
+Så kommer man videre til endnu en ny side, her skal man vælge jammy 22.04LTS, endnu en side vil åbnes:
+
+![](https://github.com/galeNight/computertec/blob/main/billeder/Billeder%20-%20oracle%20install/chose%20amd64.PNG)
+
+Her skal man vælge amd64, nu vil en download begynde. Derefter åbnes endu en ny side.
+
+![](https://github.com/galeNight/computertec/blob/main/billeder/Billeder%20-%20oracle%20install/click%20link.PNG)
+
+
+Når den er færdig åbner man den og vælger at køre den i "software"
