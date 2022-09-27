@@ -5,13 +5,12 @@ Dokumentere i jeres dagbog/rapport med tekst/screenshots, installation processen
 
 
 ## 1.
-Dag 1 gik ud på at aktivere hyper-v og installere Ubuntu på en virtuel maskine samt installation af Ubuntu styresystem og dotnet 6 installering imens der blev taget af screenshot til forklaring og derefter validering af kundens problem
-
+Dag 1 blev brugt på at aktivere Hyper-V og på at installere Ubuntu på en virtuel maskine med dotnet 6 og Visual studio code. Undervejs har vi dokumenteret processen og valideret kundens problemstilling.
 ## 2.
-Vi har valgt at bruge hypervisor type 1 som hedder hyper-v og re indbygget i windows system og skal aktiveres med en command i (cmden) command propen eller powershell
+Vi har valgt at bruge Hypervisor type 1, "Hyper-V". Hyper-V er en indbygget virtualiserings funktion i Windows. Hyper-V kan aktiveres i en Command prompt, eller Powershell.
 
 ## 3.
-Vis vi havede et linux styresystem så vil vi bruge hyperviser type 2 fordi det ikke er indbygget in i selve styresystemet og på grund af det bliver man ned til at instalere et program for at bruge det og det er kun windows 10 og op efter at der er inbygget en hypervisor så fra tidliger versioner af window bliver man nød til at bruge type 2
+I modsætning til Windows, så har Linux styresystemer ikke en indygget virtualiserings funktion som Hyper-V. I tilfældet af et Linux styresystem ville man være nød til at downloade ekstern software, den her software ville kvalificere som type 2 Hypervisor
 
 
 
