@@ -58,4 +58,4 @@ Hvis man gerne vile have at ens virtuelle maskine arbejder hurtigere, kan man æ
 På billedet her kan jeg ikke ændre på slideren, men det er ikke fordi min vm kører. Det er fordi jeg ikke har slået virtualization til i mit bios. For at tilgå bios kan jeg benytte mig af "advanced startup" og tilgå bios her ved at restarte min host computer. Når man kommer til sit bios vil det se anderledes ud alt afhængigt af ens computer, men for mig skulle jeg tilgå advanced settings
 
 
-![](https://github.com/galeNight/computertec/blob/main/billeder/Billeder%20-%20oracle%20install/Change%20BIOS%20_%20Virtualization%20on.jpg)
+![](https://github.com/galeNight/computertec/blob/main/billeder/Billeder%20-%20oracle%20install/Change%20BIOS%20_%20Virtualization.jpg)
