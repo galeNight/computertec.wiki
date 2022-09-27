@@ -88,7 +88,19 @@ Derefter kan man vælge om man vil installere nogle softwares der er klar til br
 
 ![](https://github.com/galeNight/computertec/blob/main/billeder/Billeder%20-%20oracle%20install/Updates%20and%20software%20-%20ubuntu%20install.PNG)
 
-Efter dette kommer man til et valg mellem en clean install, der overskriver ens drev hvis der er noget på det i forvejen, eller om man vil lave en partition hvor man installere ubuntu. Da vi installere en vm på et tomt virtual drev, vil vi gerne oversrkive drevet.
+Efter dette kommer man til et valg mellem en clean install, der overskriver ens drev hvis der er noget på det i forvejen, eller om man vil lave en partition hvor man installere ubuntu. Da vi installere en vm på et tomt virtual drev, vil vi gerne oversrkive drevet. Der popper desuden en prompt op som man skal sige ja til når man går videre.
 
 ![](https://github.com/galeNight/computertec/blob/main/billeder/Billeder%20-%20oracle%20install/install%20type.PNG)
 
+Så skal man vælge hvor man befinder sig i verden. Dette gøres for at finde ens tids-zone så klokken vises korrekt.
+
+![](https://github.com/galeNight/computertec/blob/main/billeder/Billeder%20-%20oracle%20install/chose%20timezone.PNG)
+
+Derefter skal man oprette en bruger.
+
+![](https://github.com/galeNight/computertec/blob/main/billeder/Billeder%20-%20oracle%20install/Create%20user.PNG)
+
+Nu går installationen rigtigt i gang, dette kan tage lidt tid. Når installationen er færdig skal man desuden genstarte sin VM.
+
+![](https://github.com/galeNight/computertec/blob/main/billeder/Billeder%20-%20oracle%20install/install%20started.PNG)
+![](https://github.com/galeNight/computertec/blob/main/billeder/Billeder%20-%20oracle%20install/install%20complete.PNG)
