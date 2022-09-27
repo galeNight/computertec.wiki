@@ -51,4 +51,11 @@ For at lave en ny virtuel maskine, skal man klikke på knappen "new". Her vil de
 
 Her kan man desuden se, at der er oprettet 2 virtuelle maskiner. Det er vigtigt at vælge den rigtige når man enten vil starte den virtuelle maskine, eller ændre indstillinger på den virtuelle maskine.
 
+Hvis man gerne vile have at ens virtuelle maskine arbejder hurtigere, kan man ændre på antallet af cpu-kerner den har til rådighed. For at gøre dette skal man tilgå settings på den virtuelle masken og derefter gå til "system" og derefter "processor". Her er der en slider hvor man kan forøger eller formindske antallet af processors. Dette kan ikke gøres mens den virtuelle maskine er i brug.
 
+![](https://github.com/galeNight/computertec/blob/main/billeder/Billeder%20-%20oracle%20install/Core%20_%20Cap%20_%20No%20_%20Virtualization%20_%20BIOS.PNG)
+
+På billedet her kan jeg ikke ændre på slideren, men det er ikke fordi min vm kører. Det er fordi jeg ikke har slået virtualization til i mit bios. For at tilgå bios kan jeg benytte mig af "advanced startup" og tilgå bios her ved at restarte min host computer. Når man kommer til sit bios vil det se anderledes ud alt afhængigt af ens computer, men for mig skulle jeg tilgå advanced settings
+
+
+![](https://github.com/galeNight/computertec/blob/main/billeder/Billeder%20-%20oracle%20install/Change%20BIOS%20_%20Virtualization%20on.jpg)
