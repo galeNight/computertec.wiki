@@ -29,3 +29,9 @@ Efter downloaden er fuldendt, køres wizarden. Wizarden køres med de ønskede i
 
 Når installationen er færdig og programmet åbnes, vil det ligne dette billede:
 ![](https://github.com/galeNight/computertec/blob/main/billeder/Billeder%20-%20oracle%20install/Oracle%20manager.PNG)
+
+For at lave en ny virtuel maskine, skal man klikke på knappen "new". Her vil der være en guidet opsætning som man kan følge, man kan evt. vælge at bruge expert mode, hvor man får alle de forskellige indstillinger med det samme.
+
+(venstre er guided mode og højre er expert mode)
+
+![](https://github.com/galeNight/computertec/blob/main/billeder/Billeder%20-%20oracle%20install/Oracle%20Ops%C3%A6tning/Create%20VM.PNG) ![](https://github.com/galeNight/computertec/blob/main/billeder/Billeder%20-%20oracle%20install/Oracle%20Ops%C3%A6tning/Expert%20mode.PNG)
