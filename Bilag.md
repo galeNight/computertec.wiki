@@ -51,3 +51,7 @@ på dette billede visse at koden ikke virker på grund af koden ikke er lavet ti
 
 Her har vi commanden på hvordan man builder og køre programmet i llinux
 
+#Terminal
+![New Terminal](https://user-images.githubusercontent.com/97892095/192453720-0eb28479-7d35-4e13-ad04-16ebad5a5d3e.png)
+
+for at kunne bruge vs code på en linux system bliver man ned til at bruge terminal eller run for at teste koden og vise at det virker 
