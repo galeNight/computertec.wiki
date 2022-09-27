@@ -30,7 +30,7 @@ Når det er gjort tryk på install now og der kan komme en Warning hvis man vil 
 
 Når installationen er færdig kan du tilkomme den virtuelle maskine som en rigtig computer bare med Ubuntu styresystem
 
-#Instalation af dotnet6
+# Instalation af dotnet6
 ![dotnet6install](https://user-images.githubusercontent.com/97892095/192431236-331114f6-3515-45b2-a7de-5cfb44057187.png)
 
 her visse hvordan vi installeret detnet6 
@@ -46,9 +46,9 @@ På dette billede visses at koden der laver json filen ikke bliver lavet som kun
 på dette billede visse at koden ikke virker på grund af koden ikke er lavet til cross platform og at på et Linux system der ikke kan ragere på input der bliver givet
 
 # Filepath
-![edited path](https://user-images.githubusercontent.com/97892095/192459499-7e47f25d-f3b9-41ea-a971-3dd53fa404fa.png)
+![path](https://user-images.githubusercontent.com/97892095/192480814-436c80f5-688b-4858-aeb0-9d969e2cfe9a.png)
 
-for at få coden til at lave filen spotiflixData.json bliver man ned til at om kode path koden så den ikke gemmer i c drev som linux ikke har
+for at få coden til at lave filen spotiflixData.json bliver man ned til at om kode path koden så den ikke gemmer i c drev som linux ikke har nu gæmmer den i linux userprofile
 
 # save file
 ![save success](https://user-images.githubusercontent.com/97892095/192460123-c9ccfa1b-a462-4d8c-9b21-d1e8da4c5401.png)
