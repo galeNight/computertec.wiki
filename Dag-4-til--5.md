@@ -6,7 +6,10 @@ I løbet af dagen har vi Installeret Docker og taget de nødvendige screenshots 
 Følg dette link for at se hvordan man installere Docker: [Installation af Docker](https://github.com/galeNight/computertec/wiki/Bilag#instalation-af-docker)
 
 ## 2. Efter installation: Vis med screenshots (og lidt beskrivende tekst) at i kan tilgå Docker fra jeres Visual Studio (køre jeres konsol app i container fra Visual Studio). 
+![](https://github.com/galeNight/computertec/blob/main/billeder/VSDocker.png)
 
+her køre vi docker i visural studio for atteste om det køre
+ 
 ## 3. Efter installation: Vis med screenshots (og lidt beskrivende tekst), at i kan deploy konsol app i container uden brug af Visual Studio. (Køre jeres konsol app fra en command prompt (eller andet terminal) med Docker kommandoer). 
 
 ## 4. _Hvis i er hurtigt færdige, så prøv at opret en konto hos Docker, og udgiv jeres konsol app til Docker repo. Køre herefter jeres konsol app i container på jeres maskine fra Docker repo (brug Docker Desktop app til dette)._
