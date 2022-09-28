@@ -75,3 +75,14 @@ for at kunne bruge virsual code skal man instalere en c# extantion for at progra
 ![New Terminal](https://user-images.githubusercontent.com/97892095/192453720-0eb28479-7d35-4e13-ad04-16ebad5a5d3e.png)
 
 for at kunne bruge vs code på en linux system bliver man ned til at bruge terminal eller run for at teste koden og vise at det virker 
+
+# instalation af docker 
+![docker instalation](https://user-images.githubusercontent.com/97892095/192714362-38790dff-6dab-4b7b-b843-c92e93cce6f1.png)
+for at download docker gå ind på docker.com og vælg download docker desktop
+
+![docker instalation2](https://user-images.githubusercontent.com/97892095/192714365-eee00f51-7a0d-4c31-9e63-ac72e071fb19.png)
+clik på og vent på at filerne bliver udpakket og instaleret
+
+![docker instalation3](https://user-images.githubusercontent.com/97892095/192714375-531478b7-a9c0-41b7-94f2-c434a4acd669.png)
+
+clik på close og nu er doker instaleret
