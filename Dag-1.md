@@ -172,7 +172,7 @@ Her ses det at min jason fil er blevet gemt i c drevet. Men når man kigger i dr
 
 Istedet for at hardcode fil pathen til c drevet kan man lave path'en relativ. Dette kan gøres på forskellige måder og her er et eksempel på hvordan det kunne gøres:
 
-![](https://github.com/galeNight/computertec/blob/main/billeder/Billeder%20-%20oracle%20install/edited%20path.PNG)
+![](https://github.com/galeNight/computertec/blob/main/billeder/FilePath.png)
 
 Her findes application data folderen. på linux hedder den .config og på windows hedder den appdata. I begge tilfælde er de normalt gemt for brugeren, man kan dog slå en funktion til, så man kan se gemte filer.
 
