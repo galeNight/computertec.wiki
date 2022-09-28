@@ -5,4 +5,5 @@ I skal påvise til chefen, at i kan udgive jeres konsol app i en Docker Linux Co
 4. _Hvis i er hurtigt færdige, så prøv at opret en konto hos Docker, og udgiv jeres konsol app til Docker repo. Køre herefter jeres konsol app i container på jeres maskine fra Docker repo (brug Docker Desktop app til dette)._
 
 # nr 1
-instalation af docker 
+vi instaleret docker sanmt dokumentation i lebet af daget 
+for at se prossen med screenshots se [instalation af docker](https://github.com/galeNight/computertec/wiki/Bilag)
