@@ -71,7 +71,7 @@ Her har vi commanden på hvordan man builder og køre programmet i llinux
 
 for at kunne bruge virsual code skal man instalere en c# extantion for at programmet virker og at virsual code kan snakke sammen med dotnet
 
-#Terminal
+# Terminal
 ![New Terminal](https://user-images.githubusercontent.com/97892095/192453720-0eb28479-7d35-4e13-ad04-16ebad5a5d3e.png)
 
 for at kunne bruge vs code på en linux system bliver man ned til at bruge terminal eller run for at teste koden og vise at det virker 
