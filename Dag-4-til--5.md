@@ -4,6 +4,6 @@ I skal påvise til chefen, at i kan udgive jeres konsol app i en Docker Linux Co
 3. Efter installation: Vis med screenshots (og lidt beskrivende tekst), at i kan deploy konsol app i container uden brug af Visual Studio. (Køre jeres konsol app fra en command prompt (eller andet terminal) med Docker kommandoer). 
 4. _Hvis i er hurtigt færdige, så prøv at opret en konto hos Docker, og udgiv jeres konsol app til Docker repo. Køre herefter jeres konsol app i container på jeres maskine fra Docker repo (brug Docker Desktop app til dette)._
 
-# nr 1
-vi instaleret docker sanmt dokumentation i lebet af daget 
-for at se prossen med screenshots se bilag [Instalation af docker](https://github.com/galeNight/computertec/wiki/Bilag#instalation-af-docker)
+# Nr 1
+I løbet af dagen har vi Installeret Docker og taget de nødvendige screenshots til at dokumentere vores arbejde.
+Følg dette link for at se hvorddan man installere Docker [Instalation af docker](https://github.com/galeNight/computertec/wiki/Bilag#instalation-af-docker)
