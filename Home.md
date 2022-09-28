@@ -12,6 +12,7 @@ Vi har fået en opgave som har et problem fra en kunde, problemet går ud på at
 
 ## Link: [Opgavekoden](https://github.com/galeNight/computertec/tree/main/OOPSpotiflixV2-master)
 
+## link: 
 
 # Gruppe 4 består af:
 *  Alex Angus Ravn
