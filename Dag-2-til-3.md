@@ -70,4 +70,4 @@ og
 
 "sudo apt-get update && \ sudo apt-get install -y dotnet-sdk-6.0"
 
-I vs code terminalen for at installere sdk og åbne de nødvendige porte.
+I vs code terminalen for at åbne de nødvendige porte og installere sdk.
