@@ -6,4 +6,4 @@ I skal påvise til chefen, at i kan udgive jeres konsol app i en Docker Linux Co
 
 # nr 1
 vi instaleret docker sanmt dokumentation i lebet af daget 
-for at se prossen med screenshots se bilag [instalation af docker](https://github.com/galeNight/computertec/wiki/Bilag/instalation af docker)
+for at se prossen med screenshots se bilag [instalation af docker](https://github.com/galeNight/computertec/wiki/Bilag)
