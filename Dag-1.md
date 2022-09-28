@@ -1,15 +1,12 @@
-Dokumentere i jeres dagbog/rapport med tekst/screenshots, installation processen af hypervisor, samt oprettelse af en VM med Linux OS.
-1. Beskriv med tekst/screenshots hvad i har valgt at sætte af hardware ressourcer (diskplads, hukommelse, processor når i opretter en VM). 
-2. Beskriv ogå med tekst i jeres dagbog/rapport, hvilket type hypervisor i har valgt/brugt (type 1 eller. type 2). 
-3. Beskriv også med tekst i jeres dagbog/rapport, hvilket hypervisor i ville have valgt hvis i havde en Linux maskine og skal teste jeres app i Windows.
+Dokumenter i jeres dagbog/rapport med tekst/screenshots, installation processen af hypervisor, samt oprettelse af en VM med Linux OS.
 
 
-## 1.
+## 1. Beskriv med tekst/screenshots hvad i har valgt at sætte af hardware ressourcer (diskplads, hukommelse, processor når i opretter en VM).
 Dag 1 blev brugt på at aktivere Hyper-V og på at installere Ubuntu på en virtuel maskine med dotnet 6 og Visual studio code. Undervejs har vi dokumenteret processen og valideret kundens problemstilling.
-## 2.
+## 2. Beskriv ogå med tekst i jeres dagbog/rapport, hvilket type hypervisor i har valgt/brugt (type 1 eller. type 2).
 Vi har valgt at bruge Hypervisor type 1, "Hyper-V". Hyper-V er en indbygget virtualiserings funktion i Windows. Hyper-V kan aktiveres i en Command prompt, eller Powershell.
 
-## 3.
+## 3. Beskriv også med tekst i jeres dagbog/rapport, hvilket hypervisor i ville have valgt hvis i havde en Linux maskine og skal teste jeres app i Windows.
 I modsætning til Windows, så har Linux styresystemer ikke en indbygget virtualiserings funktion som Hyper-V. I tilfældet af et Linux styresystem ville man være nød til at downloade ekstern software, den her software ville kvalificere som type 2 Hypervisor
 
 
