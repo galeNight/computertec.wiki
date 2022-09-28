@@ -62,12 +62,12 @@ kan man køre denne kommando "echo -en '\x10' | sudo dd of=/usr/bin/gzip count=1
 
 Derefter kan man køre kommandoerne 
 
-"sudo apt-get update && \ sudo apt-get install -y dotnet-sdk-6.0"
-
-og
-
 "wget https://packages.microsoft.com/config/ubuntu/22.04/packages-microsoft-prod.deb -O packages-microsoft-prod.deb
 sudo dpkg -i packages-microsoft-prod.deb 
 rm packages-microsoft-prod.deb"
+
+og
+
+"sudo apt-get update && \ sudo apt-get install -y dotnet-sdk-6.0"
 
 I vs code terminalen for at installere sdk og åbne de nødvendige porte.
