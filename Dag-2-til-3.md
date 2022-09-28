@@ -1,5 +1,4 @@
-Dag 2/3
-I skal påvise til chefen, at i kan udvikle i både Linux og Windows OS fra jeres Windows PC. 
+# I skal påvise til chefen, at i kan udvikle i både Linux og Windows OS fra jeres Windows PC. 
 
 > * Visual Studio Code er et godt eksempel på en Linux kompatibel software. Installer, starte og køre VS Code i Linux miljøet. (I kan se at den køre i Linux miljøet når i vælger ”Open folder” og den så viser folderne fra Linux filsystemet og ikke fra Windows filsystem)..
 
