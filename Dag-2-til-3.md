@@ -1,12 +1,13 @@
 # I skal påvise til chefen, at i kan udvikle i både Linux og Windows OS fra jeres Windows PC. 
-
+https://github.com/galeNight/computertec/wiki/_new
 > * Visual Studio Code er et godt eksempel på en Linux kompatibel software. Installer, starte og køre VS Code i Linux miljøet. (I kan se at den køre i Linux miljøet når i vælger ”Open folder” og den så viser folderne fra Linux filsystemet og ikke fra Windows filsystem)..
 
 # 1. Dokumentere i jeres dagbog/rapport med tekst/screenshots, installation processen for WSL med oprettelse af en Linux Ubuntu Terminal Virtuel Maskine på jeres Windows PC. 
 I løbet af dag 2 har vi downloadet og configuret WLS i tandem med Visual studio code. Vi har også gjort vores kode kompatibel med linux miljøer og systemer. Hele proccesen er dokumenteret.
 
 # 2. Efter installation: Vis med screenshots (og lidt beskrivende tekst) at i kan se og tilgå Linux filsystem fra Windows Stifinder. 
-![ubuntu file way](https://user-images.githubusercontent.com/97892095/192517768-a34581a0-7351-48de-8ef4-c7b37a027496.png)
+Her kan man se at vi kan tilgå vores linux filsystem med windows explorer ved at køre det fra vores linux terminal
+![ShowExplorerInLinux](https://github.com/galeNight/computertec/blob/main/billeder/ShowExplorerInLinux.png)
 
 for at finde linux filerne skal man bruge explorer.exe . fra en linux terminal(wls)eller ubuntu on winwows
 # 3. Vis med screen shot at i nu kan køre jeres konsol app i Linux miljø fra Visual Studio IDE (eller VS Code). 
