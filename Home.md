@@ -12,7 +12,7 @@ Vi har fået en opgave som har et problem fra en kunde, problemet går ud på at
 
 ## Link: [Opgavekoden](https://github.com/galeNight/computertec/tree/main/OOPSpotiflixV2-master)
 
-## link: 
+## link: [DockerHub](https://hub.docker.com/repository/docker/jona339e/spotiflix001)
 
 # Gruppe 4 består af:
 *  Alex Angus Ravn
