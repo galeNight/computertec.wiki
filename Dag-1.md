@@ -1,15 +1,15 @@
-Dokumenter i jeres dagbog/rapport med tekst/screenshots, installation processen af hypervisor, samt oprettelse af en VM med Linux OS.
+# Dokumenter i jeres dagbog/rapport med tekst/screenshots, installation processen af hypervisor, samt oprettelse af en VM med Linux OS.
 
 
-## 1. Beskriv med tekst/screenshots hvad i har valgt at sætte af hardware ressourcer (diskplads, hukommelse, processor når i opretter en VM).
+# 1. Beskriv med tekst/screenshots hvad i har valgt at sætte af hardware ressourcer (diskplads, hukommelse, processor når i opretter en VM).
 Vi har valgt at give den virtuelle maskine 20GB diskplads da det var hvad blev anbefalet. I hukommelse ville vi gerne have givet den de 4GB anbefalede RAM, men grundet den fysiske maskines begrænsede resurser valgte vi kun at give den 2GB ram, og af samme årsag har vi valgt kun at give maskinen en processor kerne
 
 [Billag til spørgsmål 1](https://github.com/galeNight/computertec/wiki/Bilag#oprettelse-af-virtuel-maskine-via-hyper-v)
 
-## 2. Beskriv ogå med tekst i jeres dagbog/rapport, hvilket type hypervisor i har valgt/brugt (type 1 eller. type 2).
+# 2. Beskriv ogå med tekst i jeres dagbog/rapport, hvilket type hypervisor i har valgt/brugt (type 1 eller. type 2).
 Vi har valgt at bruge Hypervisor type 1, "Hyper-V". Hyper-V er en indbygget virtualiserings funktion i Windows. Hyper-V kan aktiveres i en Command prompt, eller Powershell.
 
-## 3. Beskriv også med tekst i jeres dagbog/rapport, hvilket hypervisor i ville have valgt hvis i havde en Linux maskine og skal teste jeres app i Windows.
+# 3. Beskriv også med tekst i jeres dagbog/rapport, hvilket hypervisor i ville have valgt hvis i havde en Linux maskine og skal teste jeres app i Windows.
 I modsætning til Windows, så har Linux styresystemer ikke en indbygget virtualiserings funktion som Hyper-V. I tilfældet af et Linux styresystem ville man være nød til at downloade ekstern software, den her software ville kvalificere som type 2 Hypervisor
 
 
@@ -17,7 +17,7 @@ I modsætning til Windows, så har Linux styresystemer ikke en indbygget virtual
 
 
 
-## Afprøv om kundens påstand er sand via hypervisor - (Oracle)
+# Afprøv om kundens påstand er sand via hypervisor - (Oracle)
 Vi har også benyttet os af Hypervisor type 2, som er typen der ikke er indbygget i alle styresystemer. Type 2 Hypervisor kan bruges af alle versioner af Windows siden det er ekstern software. Vi har valgt at gøre det via VMM'en Oracle da dette kan benyttes af selv Windows home edition brugere. Neden under ses en gennemgang af installationen:
 
 ### Installation af oracle
