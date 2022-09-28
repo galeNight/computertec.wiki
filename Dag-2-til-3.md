@@ -11,8 +11,8 @@ Her kan man se at vi kan tilgå vores linux filsystem med windows explorer ved a
 
 for at finde linux filerne skal man bruge explorer.exe . fra en linux terminal(wls)eller ubuntu on winwows
 # 3. Vis med screen shot at i nu kan køre jeres konsol app i Linux miljø fra Visual Studio IDE (eller VS Code). 
-![dotnet build](https://user-images.githubusercontent.com/97892095/192518807-357e4b22-fcb9-483c-b885-7c1823405401.png)
-![dotnet run](https://user-images.githubusercontent.com/97892095/192518818-dc080858-f47a-49e1-8c2d-c5aee2f2cc0a.png)
+![dotnet build](https://github.com/galeNight/computertec/blob/main/billeder/DotNetBuild.png)
+![dotnet run](https://github.com/galeNight/computertec/blob/main/billeder/DotNetRun.png)
 
 her bruger vi commandet dotnet build og dotnet run for at køre det i virsual code forat gøre vores program
 
