@@ -1,17 +1,16 @@
-I skal påvise til chefen, at i kan udgive jeres konsol app i en Docker Linux Container fra jeres PC. 
-# 1. Dokumentere i jeres dagbog/rapport med tekst/screenshots, installation processen for Docker (I skal installere Docker fra jeres Visual Studio). 
+# I skal påvise til chefen, at i kan udgive jeres konsol app i en Docker Linux Container fra jeres PC. 
 
-# 2. Efter installation: Vis med screenshots (og lidt beskrivende tekst) at i kan tilgå Docker fra jeres Visual Studio (køre jeres konsol app i container fra Visual Studio). 
+## 1. Dokumentere i jeres dagbog/rapport med tekst/screenshots, installation processen for Docker (I skal installere Docker fra jeres Visual Studio). 
 
-# 3. Efter installation: Vis med screenshots (og lidt beskrivende tekst), at i kan deploy konsol app i container uden brug af Visual Studio. (Køre jeres konsol app fra en command prompt (eller andet terminal) med Docker kommandoer). 
+I løbet af dagen har vi Installeret Docker og taget de nødvendige screenshots til at dokumentere vores arbejde.
+Følg dette link for at se hvordan man installere Docker: [Installation af Docker](https://github.com/galeNight/computertec/wiki/Bilag#instalation-af-docker)
 
-# 4. _Hvis i er hurtigt færdige, så prøv at opret en konto hos Docker, og udgiv jeres konsol app til Docker repo. Køre herefter jeres konsol app i container på jeres maskine fra Docker repo (brug Docker Desktop app til dette)._
+## 2. Efter installation: Vis med screenshots (og lidt beskrivende tekst) at i kan tilgå Docker fra jeres Visual Studio (køre jeres konsol app i container fra Visual Studio). 
+
+## 3. Efter installation: Vis med screenshots (og lidt beskrivende tekst), at i kan deploy konsol app i container uden brug af Visual Studio. (Køre jeres konsol app fra en command prompt (eller andet terminal) med Docker kommandoer). 
+
+## 4. _Hvis i er hurtigt færdige, så prøv at opret en konto hos Docker, og udgiv jeres konsol app til Docker repo. Køre herefter jeres konsol app i container på jeres maskine fra Docker repo (brug Docker Desktop app til dette)._
 
 [link til spørsmal 4 bilag](https://github.com/galeNight/computertec/wiki/Bilag#publish-docker)
 
 [link til spørsmål 4 bilag](https://github.com/galeNight/computertec/wiki/Bilag#download-docker-image)
-
-
-# Nr 1
-I løbet af dagen har vi Installeret Docker og taget de nødvendige screenshots til at dokumentere vores arbejde.
-Følg dette link for at se hvordan man installere Docker: [Installation af Docker](https://github.com/galeNight/computertec/wiki/Bilag#instalation-af-docker)
