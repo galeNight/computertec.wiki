@@ -3,7 +3,9 @@ Dokumenter i jeres dagbog/rapport med tekst/screenshots, installation processen 
 
 ## 1. Beskriv med tekst/screenshots hvad i har valgt at sætte af hardware ressourcer (diskplads, hukommelse, processor når i opretter en VM).
 Vi har valgt at give den virtuelle maskine 20GB diskplads da det var hvad blev anbefalet. I hukommelse ville vi gerne have givet den de 4GB anbefalede RAM, men grundet den fysiske maskines begrænsede resurser valgte vi kun at give den 2GB ram, og af samme årsag har vi valgt kun at give maskinen en processor kerne
+
 [Billag til spørgsmål 1](https://github.com/galeNight/computertec/wiki/Bilag#oprettelse-af-virtuel-maskine-via-hyper-v)
+
 ## 2. Beskriv ogå med tekst i jeres dagbog/rapport, hvilket type hypervisor i har valgt/brugt (type 1 eller. type 2).
 Vi har valgt at bruge Hypervisor type 1, "Hyper-V". Hyper-V er en indbygget virtualiserings funktion i Windows. Hyper-V kan aktiveres i en Command prompt, eller Powershell.
 
