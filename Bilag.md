@@ -88,3 +88,33 @@ clik på og vent på at filerne bliver udpakket og installeret
 ![docker instalation3](https://github.com/galeNight/computertec/blob/main/billeder/DockerDone.png)
 
 klik på close og nu er docker installeret
+
+# Publich docker
+![publich to docker](https://user-images.githubusercontent.com/97892095/192728617-f9fd9804-d9d8-4165-9382-4104e5bcee94.png)
+
+click på build in virsual studio og vælg select publish selection
+
+![publich to docker2](https://user-images.githubusercontent.com/97892095/192728623-acb9ac16-aa81-4f14-b31c-41b63934a247.png)
+
+vælg docker contaner registry
+
+![publich to docker3](https://user-images.githubusercontent.com/97892095/192729026-13499fd0-6691-49e9-8b0f-500a8be85b68.png)
+
+vælg docker hub
+
+![public to docker4](https://user-images.githubusercontent.com/97892095/192729048-923b05fd-4d33-4f69-b3c8-59f794cd10d4.png)
+
+login med docker name og password
+
+![public to docker5](https://user-images.githubusercontent.com/97892095/192729067-5ffab85b-7ec6-4be0-9d21-acde6e0e01b6.png)
+
+vændt indtil at den er færdig med at oploade og derefter click publish
+
+# Download docker image
+![dockerhub](https://user-images.githubusercontent.com/97892095/192730858-ed625d39-ce79-4816-898e-173abaceb60b.png)
+
+her kan man clike på docker pull og få et link som man sæter in i en cmd eller powershell
+
+![dockerhub pull](https://user-images.githubusercontent.com/97892095/192730876-89287ded-8f3b-4ea6-9ba2-eaba68ee0142.png)
+
+her i powershell kan man inskrive docker pull navn/image for at downloade det til docker desktop
