@@ -89,7 +89,7 @@ clik på og vent på at filerne bliver udpakket og installeret
 
 klik på close og nu er docker installeret
 
-# Publich docker
+# Publish docker
 ![publich to docker](https://user-images.githubusercontent.com/97892095/192728617-f9fd9804-d9d8-4165-9382-4104e5bcee94.png)
 
 click på build in virsual studio og vælg select publish selection
