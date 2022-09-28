@@ -118,3 +118,6 @@ her kan man clike på docker pull og få et link som man sæter in i en cmd elle
 ![dockerhub pull](https://user-images.githubusercontent.com/97892095/192730876-89287ded-8f3b-4ea6-9ba2-eaba68ee0142.png)
 
 her i powershell kan man inskrive docker pull navn/image for at downloade det til docker desktop
+
+![docker running](https://user-images.githubusercontent.com/97892095/192732537-ee095eae-02f9-4421-af1a-d273bd7fc006.png)
+image running after downloading
