@@ -6,7 +6,7 @@ I skal påvise til chefen, at i kan udgive jeres konsol app i en Docker Linux Co
 
 [link til spørsmal 4 bilag](https://github.com/galeNight/computertec/wiki/Bilag#publish-docker)
 
-[link til spørsmål 4 bilag](https://github.com/galeNight/computertec/wiki/Bilag#publish-docker)
+[link til spørsmål 4 bilag](https://github.com/galeNight/computertec/wiki/Bilag#download-docker-image)
 
 
 # Nr 1
