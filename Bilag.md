@@ -78,9 +78,11 @@ for at kunne bruge vs code på en linux system bliver man ned til at bruge termi
 
 # Instalation af docker 
 ![docker instalation](https://github.com/galeNight/computertec/blob/main/billeder/DockerDownload.png)
+
 for at download docker gå ind på docker.com og vælg download docker desktop
 
 ![docker instalation2](https://github.com/galeNight/computertec/blob/main/billeder/DockerConfig.png)
+
 clik på og vent på at filerne bliver udpakket og installeret
 
 ![docker instalation3](https://github.com/galeNight/computertec/blob/main/billeder/DockerDone.png)
