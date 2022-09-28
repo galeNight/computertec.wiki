@@ -66,6 +66,10 @@ Denne fejlkode opstod desuden før jeg havde slået virtualization til, hvilket 
 
 ![](https://github.com/galeNight/computertec/blob/main/billeder/Billeder%20-%20oracle%20install/Windows%20Features.PNG)
 
+Nu kan jeg ændre på antallet af aktive cores, som ses her:
+
+![](https://github.com/galeNight/computertec/blob/main/billeder/Billeder%20-%20oracle%20install/Oracle%20Ops%C3%A6tning/Cores%20enabled.png)
+
 Den sidste vigtige ting at gøre, inden man starter sin vm, er at koble sin iso fil til ens vm. Dette gøres i settings --> Storage
 
 ![](https://github.com/galeNight/computertec/blob/main/billeder/Billeder%20-%20oracle%20install/Valgt%20Iso.PNG)
