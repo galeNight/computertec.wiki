@@ -50,7 +50,7 @@ Når man vil benytte sig af wsl kan man enten bruge ovenstående metode, men der
 
 Hvis man støder på dette problem under installationen:
 
-[2019-11-09 01:04:18.721] Starting server: /home/mellowd/.vscode-server/bin/86405ea23e3937316009fc27c9361deee66ffbf5/server.sh --port=0 --fileWatcherPolling=0
+~~~[2019-11-09 01:04:18.721] Starting server: /home/mellowd/.vscode-server/bin/86405ea23e3937316009fc27c9361deee66ffbf5/server.sh --port=0 --fileWatcherPolling=0
 [2019-11-09 01:04:18.721] /bin/gzip: 10: Syntax error: "(" unexpected
 [2019-11-09 01:04:18.721] tar: Child returned status 2
 [2019-11-09 01:04:18.721] tar: Error is not recoverable: exiting now
@@ -60,6 +60,7 @@ Hvis man støder på dette problem under installationen:
 [2019-11-09 01:04:18.721] ERROR: Unpacking failed: Files expected: 0, is 1
 [2019-11-09 01:04:18.721] /mnt/c/Users/mellowd/.vscode/extensions/ms-vscode-remote.remote-wsl-0.40.2/scripts/wslServer.sh: 60: /home/mellowd/.vscode-server/bin/86405ea23e3937316009fc27c9361deee66ffbf5/server.sh: not found
 [2019-11-09 01:04:18.721] VS Code Server for WSL closed unexpectedly.
+~~~
 
 kan man køre denne kommando "echo -en '\x10' | sudo dd of=/usr/bin/gzip count=1 bs=1 conv=notrunc seek=$((0x189))" for at få det til at virke.
 
