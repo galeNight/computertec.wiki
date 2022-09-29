@@ -3,23 +3,26 @@
 > * Visual Studio Code er et godt eksempel på en Linux kompatibel software. Installer, starte og køre VS Code i Linux miljøet. (I kan se at den køre i Linux miljøet når i vælger ”Open folder” og den så viser folderne fra Linux filsystemet og ikke fra Windows filsystem)..
 
 ## 1. Dokumentere i jeres dagbog/rapport med tekst/screenshots, installation processen for WSL med oprettelse af en Linux Ubuntu Terminal Virtuel Maskine på jeres Windows PC. 
-I løbet af dag 2 har vi downloadet og configuret WLS i tandem med Visual studio code. Vi har også gjort vores kode kompatibel med linux miljøer og systemer. Hele proccesen er dokumenteret.
+
+I løbet af dag 2 har vi downloadet og configureret WLS i tandem med Visual studio code. Vi har også gjort vores kode kompatibel med linux miljøer og systemer. Hele proccesen er dokumenteret.
 
 ## 2. Efter installation: Vis med screenshots (og lidt beskrivende tekst) at i kan se og tilgå Linux filsystem fra Windows Stifinder. 
-Her kan man se at vi kan tilgå vores linux filsystem med windows explorer ved at køre det fra vores linux terminal
+
+Her kan man se at vi kan tilgå vores linux filsystem med windows explorer ved at køre det fra vores linux terminal.
+
 ![ShowExplorerInLinux](https://github.com/galeNight/computertec/blob/main/billeder/ShowExplorerInLinux.png)
 
-for at finde linux filerne skal man bruge explorer.exe . fra en linux terminal(wls)eller ubuntu on winwows
 ## 3. Vis med screen shot at i nu kan køre jeres konsol app i Linux miljø fra Visual Studio IDE (eller VS Code). 
+
 ![dotnet build](https://github.com/galeNight/computertec/blob/main/billeder/DotNetBuild.png)
 ![dotnet run](https://github.com/galeNight/computertec/blob/main/billeder/DotNetRun.png)
 
-her bruger vi commandet dotnet build og dotnet run for at køre det i virsual code forat gøre vores program
+her bruger vi commandet "dotnet build" og "dotnet run" for at køre vores program gennem visual studio code.
 
 ## 4. Vis med screenshot hvordan i kan starte/køre en Linux kompatibel software i Linux miljøet på jeres Windows PC.
-![lunux i windowspng](https://user-images.githubusercontent.com/97892095/192519791-f4129e84-793f-4b4e-9305-aaf6f09fd2c6.png)
+![linux i windowspng](https://user-images.githubusercontent.com/97892095/192519791-f4129e84-793f-4b4e-9305-aaf6f09fd2c6.png)
 
-det er mulig at køre linux progammer på windows da det er cross platform men kun fra window 10 op op efter
+det er mulig at køre linux programmer på windows da windows er cross platform men kun fra windows 10 op op efter
 
 
 
@@ -29,7 +32,7 @@ det er mulig at køre linux progammer på windows da det er cross platform men k
 
 For at installere WSL på windows 10 home edition, skal man først ind og slå windows subsystem for linux til. Dette gøres i "Turn windows features on or off". Her finder man "windows subsystem for linux" og slår den til i en checkbox. Når man har gjort dette skal ens pc genstarte.
 
-Når computeren er genstartet skal man instalelre det linux subsystem man gerne vil køre, vi har valgt at installere ubuntu. En nem måde at gøre dette på, er at åbne microsoft store og søge på ubuntu, her kan man vælge en specifik version hvis det ønskes, og installere den.
+Når computeren er genstartet skal man installere det linux subsystem man gerne vil køre, vi har valgt at installere ubuntu. En nem måde at gøre dette på, er at åbne microsoft store og søge på ubuntu, her kan man vælge en specifik version hvis det ønskes, og installere den.
 
 Nu kan man åbne en ubuntu terminal ved at åbne ubuntu appen man har installeret.
 
@@ -41,9 +44,9 @@ Hvis man har installeret wsl og vs code, skal man installere en extension som fi
 
 Nu kan man åbne wsl på 2 forskellige måder:
 
-I cmd/bash kan man skrive kommandoen "wsl" for at åbne wsl, nu kan man navigere til det repo man gerne vil åbne med vs code. Når man har fundet sit repo, skal man skrive "code ." hvorefter vs code vil åbne. VS CODE vil installere nogle forskellige ting for at kunne virke. For opsætning af vs code i linux se dag 1.
+I cmd/bash kan man skrive kommandoen "wsl" for at åbne wsl, nu kan man navigere til det repo man gerne vil åbne med vs code. Når man har fundet sit repo, skal man skrive "code ." hvorefter vs code vil åbne. Vs code vil installere nogle forskellige ting for at kunne virke. For opsætning af vs code i linux se dag 1.
 
-når man vil benytte sig af wsl kan man enten bruge ovenstående metode, men der burde meget gerne være dukket et grønt symbol op på windows VS code hvor der står wsl. Dette kan man klikke på og vælge new window for at åbne wsl med et standard distro(ubuntu i vores tilfælde).
+Når man vil benytte sig af wsl kan man enten bruge ovenstående metode, men der burde meget gerne være dukket et grønt symbol op på windows VS code hvor der står wsl. Dette kan man klikke på og vælge new window for at åbne wsl med et standard distro(ubuntu i vores tilfælde).
 
 Hvis man støder på dette problem under installationen:
 
