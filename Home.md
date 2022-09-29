@@ -6,9 +6,6 @@ Vi skal derfor nu gengive fejlen ved at køre softwaren i et linux miljø, i et 
 
 Alt dette skal dokumenteres i form af screenshots med tilhørende tekst.
 
-
-~~Vi har fået en opgave som har et problem fra en kunde, problemet går ud på at vi skal finde ud af hvorfor json filen ikke kan blive lavet og der efter tilpasse koden til at fungere til Ubuntu styresystem og cross platform~~
-
 ## Link: [Dag 1](https://github.com/galeNight/computertec/wiki/Dag-1)
 
 ## Link: [Dag 2/3](https://github.com/galeNight/computertec/wiki/Dag-2-til-3)
