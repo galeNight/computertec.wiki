@@ -6,7 +6,7 @@ Her har vi installeret hyper-v via cmd man kan også gøre det via PowerShell ve
 # Installation af wls via PowerShell
 ![instaliton af wls via powershell rettet](https://user-images.githubusercontent.com/97892095/192340520-8ffa8599-8fde-4bb6-bce2-061de9511218.png)
 
-Her bruger vi wsl ti installere Ubuntu sub system til Windows via PowerShell ved brug af domsmanden wsl --install -b ubuntu
+Her bruger vi wsl til at installere Ubuntu sub system til Windows via PowerShell ved brug af domsmanden wsl --install -b ubuntu
 
 # Oprettelse af virtuel maskine via hyper-v
 ![hukomelse på vm rettet](https://user-images.githubusercontent.com/97892095/192340848-a976bd19-491e-4684-934b-1c5f82ce3aa8.png)
