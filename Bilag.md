@@ -48,35 +48,35 @@ på dette billede visse at koden ikke virker på grund af koden ikke er lavet ti
 # Filepath
 ![path](https://user-images.githubusercontent.com/97892095/192480814-436c80f5-688b-4858-aeb0-9d969e2cfe9a.png)
 
-for at få coden til at lave filen spotiflixData.json bliver man ned til at om kode path koden så den ikke gemmer i c drev som linux ikke har nu gæmmer den i linux userprofile
+for at få coden til at lave filen spotiflixData.json bliver man nød til at om kode path kode delen så den ikke gemmer i c drev som linux ikke har, men gemmer den i Linux userprofile
 
 # save file
 ![save success](https://user-images.githubusercontent.com/97892095/192460123-c9ccfa1b-a462-4d8c-9b21-d1e8da4c5401.png)
 
 når man har ændret path wayen så kan den genarare en file og gemme den i det valgte sted
 
-# SDK dotnet install 
+# SDK dotnet Installation
 ![sdk install start](https://user-images.githubusercontent.com/97892095/192457599-df447595-a09b-4927-b0b5-7e749dc8b07f.png)
 
-her vissen hvad man skal instalere SDK dotnet 6 på lunix for at få c# til at virke på linux
+her visses hvad man skal installere SDK dotnet 6 på lunix for at få c# til at virke på linux
 
 # Dotnet build og run
 ![dotnet build](https://user-images.githubusercontent.com/97892095/192452113-6ede9b7f-2ed2-463d-8f34-0e05d24f2e6e.png)
 ![dotnet run](https://user-images.githubusercontent.com/97892095/192452120-646bf195-2b21-4e45-9870-4d7e56ce35b2.png)
 
-Her har vi commanden på hvordan man builder og køre programmet i llinux
+Her har vi kommandoen på hvordan man builder og køre programmet i linux
 
-# virsual code install c#
+# virtual code installer c#
 ![install vs code](https://user-images.githubusercontent.com/97892095/192458326-6022e788-cae9-41f0-b9bb-d7d47f5b36a1.png)
 
-for at kunne bruge virsual code skal man instalere en c# extantion for at programmet virker og at virsual code kan snakke sammen med dotnet
+for at kunne bruge Visual code skal man installere en c# extension for at programmet virker og at Visual code kan snakke sammen med dotnet
 
 # Terminal
 ![New Terminal](https://user-images.githubusercontent.com/97892095/192453720-0eb28479-7d35-4e13-ad04-16ebad5a5d3e.png)
 
 for at kunne bruge vs code på en linux system bliver man ned til at bruge terminal eller run for at teste koden og vise at det virker 
 
-# Instalation af docker 
+# Installation af docker 
 ![docker instalation](https://github.com/galeNight/computertec/blob/main/billeder/DockerDownload.png)
 
 for at download docker gå ind på docker.com og vælg download docker desktop
