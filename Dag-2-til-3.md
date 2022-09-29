@@ -64,6 +64,8 @@ Hvis man støder på dette problem under installationen:
 
 kan man køre denne kommando "echo -en '\x10' | sudo dd of=/usr/bin/gzip count=1 bs=1 conv=notrunc seek=$((0x189))" for at få det til at virke.
 
+[Link til kommando](https://github.com/microsoft/WSL/issues/4461#issuecomment-1148455810)
+
 Derefter kan man køre kommandoerne 
 
 "wget https://packages.microsoft.com/config/ubuntu/22.04/packages-microsoft-prod.deb -O packages-microsoft-prod.deb
