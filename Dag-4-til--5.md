@@ -27,6 +27,6 @@ Her bruger vi Docker run for at køre programmet efter det er blevet buildet
 
 ## 4. _Hvis i er hurtigt færdige, så prøv at opret en konto hos Docker, og udgiv jeres konsol app til Docker repo. Køre herefter jeres konsol app i container på jeres maskine fra Docker repo (brug Docker Desktop app til dette)._
 
-[link til spørsmal 4 bilag](https://github.com/galeNight/computertec/wiki/Bilag#publish-docker)
+[link til spørsmal 4 bilag (publish-docker)](https://github.com/galeNight/computertec/wiki/Bilag#publish-docker)
 
-[link til spørsmål 4 bilag](https://github.com/galeNight/computertec/wiki/Bilag#download-docker-image)
+[link til spørsmål 4 bilag (download-docker-image)](https://github.com/galeNight/computertec/wiki/Bilag#download-docker-image)
