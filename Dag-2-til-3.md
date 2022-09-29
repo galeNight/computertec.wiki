@@ -4,7 +4,7 @@
 
 ## 1. Dokumentere i jeres dagbog/rapport med tekst/screenshots, installation processen for WSL med oprettelse af en Linux Ubuntu Terminal Virtuel Maskine på jeres Windows PC. 
 
-I løbet af dag 2 har vi downloadet og configureret WLS i tandem med Visual studio code. Vi har også gjort vores kode kompatibel med linux miljøer og systemer. Hele proccesen er dokumenteret.
+I løbet af dag 2 har vi downloadet og configureret WSL i tandem med Visual studio code. Vi har også gjort vores kode kompatibel med linux miljøer og systemer. Hele proccesen er dokumenteret.
 
 ## 2. Efter installation: Vis med screenshots (og lidt beskrivende tekst) at i kan se og tilgå Linux filsystem fra Windows Stifinder. 
 
