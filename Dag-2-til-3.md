@@ -62,9 +62,7 @@ Hvis man støder på dette problem under installationen:
 [2019-11-09 01:04:18.721] VS Code Server for WSL closed unexpectedly.
 ~~~
 
-kan man køre denne kommando "echo -en '\x10' | sudo dd of=/usr/bin/gzip count=1 bs=1 conv=notrunc seek=$((0x189))" for at få det til at virke.
-
-[Link til kommando](https://github.com/microsoft/WSL/issues/4461#issuecomment-1148455810)
+kan man køre denne kommando "echo -en '\x10' | sudo dd of=/usr/bin/gzip count=1 bs=1 conv=notrunc seek=$((0x189))" for at få det til at virke. [Link til kommando](https://github.com/microsoft/WSL/issues/4461#issuecomment-1148455810)
 
 Derefter kan man køre kommandoerne 
 
