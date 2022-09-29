@@ -1,5 +1,13 @@
 # Indledning: 
-Vi har fået en opgave som har et problem fra en kunde, problemet går ud på at vi skal finde ud af hvorfor json filen ikke kan blive lavet og der efter tilpasse koden til at fungere til Ubuntu styresystem og cross platform
+
+I vores case, har vi leveret et stykke dysfunktionelt software, som kunden har sendt tilbage. Da kunden installerede softwaren på deres Linux maskine, oprettede den ikke filen ”spotiflixdata.json”.
+
+Vi skal derfor nu gengive fejlen ved at køre softwaren i et linux miljø, i et linux docker miljø, samt at rette fejlen så det kan køres cross-platform og vise at det virker i et linux miljø, et wsl linux miljø og et docker linux miljø, samt hvordan alle disse bliver installeret.
+
+Alt dette skal dokumenteres i form af screenshots med tilhørende tekst.
+
+
+~~Vi har fået en opgave som har et problem fra en kunde, problemet går ud på at vi skal finde ud af hvorfor json filen ikke kan blive lavet og der efter tilpasse koden til at fungere til Ubuntu styresystem og cross platform~~
 
 ## Link: [Dag 1](https://github.com/galeNight/computertec/wiki/Dag-1)
 
