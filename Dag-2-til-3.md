@@ -6,7 +6,7 @@
 
 I løbet af dag 2 har vi downloadet og configureret WSL i tandem med Visual studio code. Vi har også gjort vores kode kompatibel med linux miljøer og systemer. [Proccesen er dokumenteret her](https://github.com/galeNight/computertec/wiki/Bilag#Installation-af-wls-via-PowerShell)
 
-## 2. Efter installation: Vis med screenshots (og lidt beskrivende tekst) at i kan se og tilgå Linux filsystem fra Windows Stifinder. 
+## 2. Efter installationen: Vis med screenshots (og lidt beskrivende tekst) at i kan se og tilgå Linux filsystem fra Windows Stifinder. 
 
 Her kan man se at vi kan tilgå vores linux filsystem med windows explorer ved at køre det fra vores linux terminal.
 
@@ -17,14 +17,14 @@ Her kan man se at vi kan tilgå vores linux filsystem med windows explorer ved a
 ![dotnet build](https://github.com/galeNight/computertec/blob/main/billeder/DotNetBuild.png)
 ![dotnet run](https://github.com/galeNight/computertec/blob/main/billeder/DotNetRun.png)
 
-her bruger vi commandet "dotnet build" og "dotnet run" for at køre vores program gennem visual studio code.
+Her bruger vi commandet "dotnet build" og "dotnet run" for at køre vores program gennem visual studio code. Dette gøres i øvrigt via vs codes indbygget terminal.
 
 ## 4. Vis med screenshot hvordan i kan starte/køre en Linux kompatibel software i Linux miljøet på jeres Windows PC.
 ![linux i windowspng](https://user-images.githubusercontent.com/97892095/192519791-f4129e84-793f-4b4e-9305-aaf6f09fd2c6.png)
 
-det er mulig at køre linux programmer på windows da windows er cross platform men kun fra windows 10 op op efter
+Det er mulig at køre linux programmer på windows da windows er cross platform men kun fra windows 10 op op efter.
 
-
+VS Code er et kompatibelt program som både kan køres i windows og linux. For at anvende programmet i et linux miljø direkte fra windows, benyttes wsl. Wsl kan åbnes ved at klikke på den grønne wsl knap nederst til venstre i vs code. I ovenstående billede er teksten ændret til "opening remote" da der skal etableres en forbindelse når man køre wsl.
 
 
 ## Installation af WSL på Windows 10 Home edition
