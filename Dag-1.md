@@ -2,7 +2,7 @@
 
 
 ## 1. Beskriv med tekst/screenshots hvad i har valgt at sætte af hardware ressourcer (diskplads, hukommelse, processor når i opretter en VM).
-Vi har valgt at give den virtuelle maskine 30GB plads da det var over minimumskravet og vi havde massere af plads at tage af. Af samme grund har vi også valgt at give den 8GB ram og 6 processor kerner.
+Vi har valgt at give den virtuelle maskine 30GB plads da det var over minimumskravet og vi havde masser af plads at tage af. Af samme grund har vi også valgt at give den 8GB ram og 6 processor kerner.
 
 [Bilag til spørgsmål 1](https://github.com/galeNight/computertec/wiki/Bilag#oprettelse-af-virtuel-maskine-via-hyper-v)
 
